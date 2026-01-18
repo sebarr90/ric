@@ -1,0 +1,267 @@
+{
+    "ric_id": "RIC-06",
+    "titulo": "Puesta a Tierra y Enlace Equipotencial",
+    "fecha_vigencia": "2021",
+    "secciones": [
+        {
+            "numero": "1",
+            "titulo": "Objetivos",
+            "pagina": 1,
+            "contenido": null,
+            "sub_puntos": [
+                {
+                    "numero": "1.1",
+                    "pagina": 1,
+                    "contenido": "El objetivo del presente pliego técnico es establecer los requisitos de seguridad que deben cumplir los sistemas de puesta a tierra, protección contra rayos y enlaces equipotenciales, en las instalaciones de consumo de energía eléctrica del país."
+                },
+                {
+                    "numero": "1.2",
+                    "pagina": 1,
+                    "contenido": "Los sistemas de puesta a tierra y protección contra rayos se establecen principalmente con el objeto de limitar las tensiones con respecto a tierra que puedan presentarse, en un momento dado, en las masas metálicas de los elementos que componen una instalación de consumo, asegurando la operación de las protecciones y controlando de esta forma el riesgo tanto para las personas como para los equipos."
+                }
+            ]
+        },
+        {
+            "numero": "2",
+            "titulo": "Alcance",
+            "pagina": 1,
+            "contenido": "Este pliego técnico aplica a todas las instalaciones de consumo de energía eléctrica. El ámbito comprende a las instalaciones de consumo de baja y media tensión. Cuando en los otros Pliegos Técnicos Normativos de este Reglamento, prescriban como obligatoria la incorporación de puestas a tierra de algún elemento o parte de la instalación, dichas puestas a tierra se regirán por el contenido del presente pliego.",
+            "sub_puntos": []
+        },
+        {
+            "numero": "3",
+            "titulo": "Definiciones",
+            "pagina": [
+                1,
+                2
+            ],
+            "contenido": "Las normas técnicas a las que se hace referencia a continuación son parte integrante del presente pliego técnico y solo deben ser aplicadas en los puntos en los cuales son citadas. Nota: Para la aplicación de este pliego técnico se podrán utilizar, en reemplazo de las normas IEC, las normas UNE equivalentes.",
+            "sub_puntos": [
+                {
+                    "numero": "3.1",
+                    "pagina": 1,
+                    "contenido": "ASTM G162-18: 2018 - Standard Practice for Conducting and Evaluating Laboratory Corrosions Tests in Soils."
+                },
+                {
+                    "numero": "3.2",
+                    "pagina": 1,
+                    "contenido": "ASTM G1-03(2017)e1: 2017 - Standard Practice for Preparing, Cleaning, and Evaluating Corrosion Test Specimens."
+                },
+                {
+                    "numero": "3.3",
+                    "pagina": 1,
+                    "contenido": "ASTM B8-11(2017): 2017 - Standard Specification for Concentric-Lay-Stranded Copper Conductors, Hard, Medium-Hard, or Soft."
+                },
+                {
+                    "numero": "3.4",
+                    "pagina": 1,
+                    "contenido": "IEC 60228: 2004 - Conductors of insulated cables."
+                },
+                {
+                    "numero": "3.5",
+                    "pagina": 1,
+                    "contenido": "IEC 61643-11: 2011 - Low-voltage surge protective devices - Part 11: Surge protective devices connected to low-voltage power systems - Requirements and test methods"
+                },
+                {
+                    "numero": "3.6",
+                    "pagina": 2,
+                    "contenido": "IEC 61557-5: 2019 - Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 5: Resistance to earth."
+                },
+                {
+                    "numero": "3.7",
+                    "pagina": 2,
+                    "contenido": "IEC 62305-2: 2010 - Protection against lightning - Part 2: Risk management."
+                },
+                {
+                    "numero": "3.8",
+                    "pagina": 2,
+                    "contenido": "IEC 62305-3: 2010 - Protection against lightning - Part 3: Physical damage to structures and life hazard."
+                },
+                {
+                    "numero": "3.9",
+                    "pagina": 2,
+                    "contenido": "IEC 62561-2: 2018 - Lightning protection system components (LPSC) - Part 2: Requirements for conductors and earth electrodes"
+                },
+                {
+                    "numero": "3.10",
+                    "pagina": 2,
+                    "contenido": "IEC TR 61000-5-2: 1997 - Electromagnetic compatibility (EMC) – Part 5: Installation and mitigation guidelines – Section 2: Earthing and cabling."
+                },
+                {
+                    "numero": "3.11",
+                    "pagina": 2,
+                    "contenido": "IEEE Std 80: 2013 - Guide for Safety in AC Substation Grounding"
+                },
+                {
+                    "numero": "3.12",
+                    "pagina": 2,
+                    "contenido": "IEEE Std 81: 2012 - Guide for Measuring Earth Resistivity, Ground Impedance, and Earth Surface Potentials of a Grounding System."
+                },
+                {
+                    "numero": "3.13",
+                    "pagina": 2,
+                    "contenido": "IEEE Std 837: 2014 - Standard for Qualifying Permanent Connections Used in Substation Grounding."
+                },
+                {
+                    "numero": "3.14",
+                    "pagina": 2,
+                    "contenido": "IEEE Std 998: 2012 - Guide for Direct Lightning Stroke Shielding of Substations"
+                },
+                {
+                    "numero": "3.15",
+                    "pagina": 2,
+                    "contenido": "NFPA 780: 2020 - Standard for the Installation of Lightning Protection Systems"
+                },
+                {
+                    "numero": "3.16",
+                    "pagina": 2,
+                    "contenido": "UL 467: 2013 - Grounding and Bonding Equipment"
+                },
+                {
+                    "numero": "3.17",
+                    "pagina": 2,
+                    "contenido": "UNE 21186: 2011 - Protección contra el rayo: Pararrayos con dispositivo de cebado."
+                },
+                {
+                    "numero": "3.18",
+                    "pagina": 2,
+                    "contenido": "UNE-EN 50550: 2012 - Dispositivos de protección contra sobretensiones a frecuencia industrial para usos domésticos y análogos (POP)"
+                }
+            ]
+        },
+        {
+            "numero": "4",
+            "titulo": "Terminología",
+            "pagina": [
+                2,
+                3
+            ],
+            "contenido": null,
+            "sub_puntos": [
+                {
+                    "numero": "4.1",
+                    "pagina": 2,
+                    "contenido": "Aislación: Conjunto de elementos utilizados en la ejecución de una instalación o construcción de un aparato o equipo y cuya finalidad es evitar el contacto con o entre partes activas."
+                },
+                {
+                    "numero": "4.2",
+                    "pagina": 2,
+                    "contenido": "Aislamiento: Magnitud numérica que caracteriza la aislación de un material, equipo o instalación."
+                },
+                {
+                    "numero": "4.3",
+                    "pagina": 2,
+                    "contenido": "Falla permanente: Falla que tiene una duración suficiente como para que los parámetros del circuito o parte del sistema en falla alcancen sus valores estables."
+                },
+                {
+                    "numero": "4.4",
+                    "pagina": 2,
+                    "contenido": "Superintendencia: Superintendencia de Electricidad y Combustibles."
+                },
+                {
+                    "numero": "4.5",
+                    "pagina": 2,
+                    "contenido": "Tierras",
+                    "sub_items": [
+                        {
+                            "numero": "4.5.1",
+                            "pagina": 2,
+                            "contenido": "Sistema de puesta a tierra (SPT): Lo componen todas las conexiones eléctricas, elementos y dispositivos que forman parte de la puesta a tierra de un sistema, instalación o un equipo eléctrico. Dentro de la definición anterior, se considera el sistema de electrodos de tierra interconectados, conductores desnudos enterrados, conectores, camarillas de registro, conductores, aditivos, según corresponda, los cuales en su conjunto, permiten formar una base de potencial común de conexión a tierra para los dispositivos eléctricos o estructuras metálicas, para obtener una medida de protección adicional, minimizando el peligro a la exposición a altos voltajes de paso o de contacto o un camino de baja impedancia para corrientes de falla."
+                        },
+                        {
+                            "numero": "4.5.2",
+                            "pagina": 3,
+                            "contenido": "Puesta, conectar o poner a tierra: La puesta o conexión a tierra es unir eléctricamente y de forma directa a través de un conductor, sin fusibles ni protección alguna, una instalación eléctrica, una parte de un circuito eléctrico o un elemento o estructura conductora que no forma parte de un circuito eléctrico activo, con el SPT."
+                        },
+                        {
+                            "numero": "4.5.3",
+                            "pagina": 3,
+                            "contenido": "4.5.3 Terminal de captación o dispositivo de intercepción de rayos: Elemento metálico cuya función es interceptar los rayos que podrían impactar directamente sobre la instalación a proteger. Por lo general se conoce este dispositivo como pararrayos y/o pararrayos tipo punta Franklin."
+                        },
+                        {
+                            "numero": "4.5.4",
+                            "pagina": 3,
+                            "contenido": "Tensión de contacto: Diferencia de potencial entre el aumento de potencial de tierra y el potencial de superficie en el punto en que una persona está de pie, mientras que al mismo tiempo tiene una mano o parte de su cuerpo en contacto con una estructura conectada a tierra."
+                        },
+                        {
+                            "numero": "4.5.5",
+                            "pagina": 3,
+                            "contenido": "Tensión de paso: Diferencia de potencial que experimenta una persona con una separación de un metro entre sus pies, sin tocar ningún objeto conectado a tierra."
+                        },
+                        {
+                            "numero": "4.5.6",
+                            "pagina": 3,
+                            "contenido": "Tierra de protección: Se entenderá por tierra de protección a la puesta a tierra de toda pieza conductora que no forma parte del circuito eléctrico activo, pero que en condiciones de falla puede quedar energizada. Su finalidad es proteger a las personas contra tensiones de contacto peligrosas."
+                        },
+                        {
+                            "numero": "4.5.7",
+                            "pagina": 3,
+                            "contenido": "Tierra de servicio: Se entenderá por tierra de servicio a poner a tierra un punto de la alimentación, en particular el neutro del empalme en caso de instalaciones conectadas en BT o el neutro del transformador que alimente la instalación en caso de empalmes en media tensión, alimentados con transformadores monofásicos o trifásicos con su secundario conectado en estrella."
+                        },
+                        {
+                            "numero": "4.5.8",
+                            "pagina": 3,
+                            "contenido": "Tierra de referencia: Parte de la tierra considerada como conductora cuyo potencial eléctrico es considerado, por convención, igual a cero, estando fuera de la zona de influencia de toda instalación de puesta a tierra. La tierra de referencia también es denominada “tierra lejana”."
+                        },
+                        {
+                            "numero": "4.5.9",
+                            "pagina": 3,
+                            "contenido": "Tierra, electrodos de: Son barras, planchas, cintas o conductores de cobre desnudos, enterrados, cuya finalidad es establecer contacto eléctrico con el suelo."
+                        },
+                        {
+                            "numero": "4.5.10",
+                            "pagina": 3,
+                            "contenido": "Tierra, resistividad específica de: Es la resistencia eléctrica específica del suelo en consideración; usualmente se representa como la resistencia de un cubo de arista unitaria, medida entre dos caras opuestas de él. En el sistema internacional de unidades de medida, su unidad es el Ohm*m2/m = Ohm*m."
+                        },
+                        {
+                            "numero": "4.5.11",
+                            "pagina": 3,
+                            "contenido": "Tierra funcional: Es la puesta a tierra cuyo objetivo es asegurar el correcto funcionamiento del equipamiento eléctrico y permitir un correcto y confiable funcionamiento de la instalación."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "numero": "5",
+            "titulo": "Exigencias generales",
+            "pagina": 3,
+            "contenido": null,
+            "sub_puntos": [
+                {
+                    "numero": "5.1",
+                    "pagina": 3,
+                    "contenido": "El sistema de puesta a tierra (SPT) de una instalación de consumo de electricidad deberá diseñarse y ejecutarse con el objetivo que en el conjunto de instalaciones, edificios y superficie próxima del terreno no aparezcan diferencias de potencial peligrosas y que, al mismo tiempo, permita el paso a tierra de las corrientes de falla o las de descarga de origen atmosférico."
+                },
+                {
+                    "numero": "5.3",
+                    "pagina": 3,
+                    "contenido": "Un sistema de puesta a tierra debe cumplir con las siguientes funciones:",
+                    "lista": [
+                        "a) Garantizar las condiciones de seguridad de los seres vivos, con respecto al sistema eléctrico instalado.",
+                        "b) Garantizar que los voltajes de contacto y de paso se mantengan en valores tolerables para las personas.",
+                        "c) Permitir a los equipos de protección despejar la falla en un tiempo seguro para los usuarios.",
+                        "d) Servir de referencia común al sistema eléctrico.",
+                        "e) Conducir y disipar las corrientes de falla, electrostática y de rayo, a través del conductor de protección a tierra sin riesgos de sobreesfuerzos térmicos, termomecánicos ni electromecánicos peligrosos ni de choques eléctricos debidos a estas corrientes.",
+                        "f) Realizar una conexión de baja impedancia con la tierra y con puntos de referencia de los equipos."
+                    ]
+                },
+                {
+                    "numero": "5.6",
+                    "pagina": 4,
+                    "contenido": "La elección e instalación de los materiales que aseguren la puesta a tierra deben ser tales que:",
+                    "sub_items": [
+                        {
+                            "numero": "5.6.1",
+                            "contenido": "El valor de la resistencia de puesta a tierra esté conforme con las normas de protección y de funcionamiento de la instalación y se mantenga de esta manera a lo largo del tiempo, teniendo en cuenta los requisitos generales indicados en el Pliego Técnico Normativo RIC N°05..."
+                        },
+                        {
+                            "numero": "5.6.2",
+                            "contenido": "Las corrientes de falla a tierra y las corrientes de fuga puedan circular sin peligro, particularmente desde el punto de vista de solicitaciones térmicas, mecánicas y eléctricas."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
